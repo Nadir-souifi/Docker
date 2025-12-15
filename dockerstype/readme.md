@@ -1,0 +1,1 @@
+![alt text](<Capture d'écran 2025-12-15 145406.png>)
